@@ -13,6 +13,10 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.4
+
+- The order cards at the top no longer flicker or disappear when you tap the board.
+
 ## What changed in 0.2.3
 
 - Fixes the SideStore install check (the app's permission notes were blank).
