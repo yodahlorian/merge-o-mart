@@ -1,4 +1,10 @@
 {
- "retired": 0,
- "history": []
+ "retired": 1,
+ "history": [
+  {
+   "tag": "v0.2.2-beta",
+   "downloads": 1,
+   "retired": "2026-12-07 16:26:35"
+  }
+ ]
 }
