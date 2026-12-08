@@ -13,6 +13,10 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.7
+
+- The Library only shows items you have made yourself, by merging or from a machine. Cobwebbed stock no longer counts.
+
 ## What changed in 0.2.6
 
 - SAL walks you through the shop when you start. Replay it any time from Settings.
