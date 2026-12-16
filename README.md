@@ -13,6 +13,12 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.13
+
+- The Jamboree campfire burns with real, flickering fire: on the board, the banner, the camp page and in the Library.
+- SAL's keepsake scout hat is a proper 3D campaign hat.
+- The cheat menu has event cheats: start the sale, stamps, next sale prize, catcher, start or enter the Jamboree, badges, camp points, scout tasks, camp machines, keepsakes, rush orders and the reward spot. Stamps can be spawned too.
+
 ## What changed in 0.2.12
 
 - Storage grows with every slot you buy.
