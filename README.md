@@ -13,6 +13,19 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.11
+
+- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
+- The i on an event item opens its event page.
+- Messages no longer slip out of their box.
+
+## What changed in 0.2.11
+
+- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
+- The i on an event item opens its event page.
+- SAL wearing his scout hat no longer shows up as a grey box.
+- Messages no longer slip out of their box.
+
 ## What changed in 0.2.10
 
 - Machines recharge a set of charges every 60 seconds at every level. Event machines keep their 10 minutes.

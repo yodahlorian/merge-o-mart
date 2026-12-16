@@ -1,5 +1,5 @@
 {
- "retired": 7,
+ "retired": 8,
  "history": [
   {
    "tag": "v0.2.2-beta",
@@ -45,6 +45,11 @@
    "tag": "v0.2.9-beta",
    "downloads": 1,
    "retired": "2026-12-15 21:14:37"
+  },
+  {
+   "tag": "v0.2.10-beta",
+   "downloads": 1,
+   "retired": "2026-12-15 21:49:35"
   }
  ],
  "self": {
