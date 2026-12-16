@@ -13,6 +13,11 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.12
+
+- Storage grows with every slot you buy.
+- Organize storage: drag items to rearrange, or sort by NAME, TYPE or RARITY, ascending or descending. A tap still puts an item back on the board.
+
 ## What changed in 0.2.11
 
 - The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
