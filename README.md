@@ -13,6 +13,12 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.20
+
+- NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. Six weekly events now take turns.
+- NEW SEASONAL EVENT: MISS GALAXY PAGEANT (opens May 15), two weeks at the pageant with its own board and energy (applause). A sash press and a spotlight stage (8 levels each), Sashes and Crowns chains (10 tiers each), 12 tasks with the contestants and the cast, and a tiara for SAL.
+- KEEPSAKE MACHINE RANK 6: the Spotlight. Merge two rank-5 keepsake machines to reach it.
+
 ## What changed in 0.2.19
 
 - NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens up to a Ninefold treasure. Five weekly events now take turns.
