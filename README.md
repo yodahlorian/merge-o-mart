@@ -13,6 +13,12 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.21
+
+- NEW WEEKLY EVENT: COMET PETE'S GOLD RUSH. Pete's Sluice Cart pans for gold: merge nuggets up to the mother lode. Seven weekly events now take turns.
+- NEW SEASONAL EVENT: SPACE RACE SUMMER (opens Jul 1), two weeks on the launch pad with its own board and energy (countdown). A parts lathe and a fuel pump (8 levels each), Rocket Parts and Fuel chains (10 tiers each), 12 tasks with the cast, and a flight cap with goggles for SAL.
+- KEEPSAKE MACHINE RANK 7: the Launch Tower. Merge two rank-6 keepsake machines to reach it.
+
 ## What changed in 0.2.20
 
 - NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. Six weekly events now take turns.
