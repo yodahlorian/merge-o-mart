@@ -13,6 +13,12 @@ Beta by **Devious Developments**.
 **On iPhone and Android:** [merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) (the `android` release holds the .apk).
 Cloud save carries one save between your phone and your PC (Settings > Cloud save).
 
+## What changed in 0.2.18
+
+- NEW WEEKLY EVENT: ROBOT RODEO with Sparks. His Wind-up Corral sends tin robots trotting: merge wind-ups from a key up to a golden bronco bot, cash them in, climb the prize track. Four weekly events now take turns.
+- NEW SEASONAL EVENT: SWEETHEART SATELLITE (opens Feb 7), two weeks in the Love Shack with its own board and energy (hearts). A card press and a chocolate pot (8 levels each), Valentines and Chocolates chains (10 tiers each), 12 tasks with the cast, a 30-step track, and two keepsakes: a bow tie for SAL and a Love-o-meter for your main board.
+- SAL wears his newest neck piece as well as his newest hat.
+
 ## What changed in 0.2.17
 
 - NEW WEEKLY EVENT: DRIVE-IN MOVIE NIGHT with Slick. His Popcorn Cart pops film reels: merge them from a film strip up to a golden premiere ticket, cash them in, climb the prize track. Three weekly events now take turns.
